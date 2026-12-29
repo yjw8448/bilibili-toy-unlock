@@ -1,8 +1,9 @@
 // ==UserScript==
 // @name         B站 Toy 资源免三连解锁
 // @namespace    local.toy.unlock
-// @version      1.0.0
+// @version      1.0.2
 // @description  跳过 B站 Toy 活动页的关注/点赞/投币/收藏验证，点击「获取资源」直接解锁资料
+// @tag          B站,Toy,资源解锁,免三连
 // @match        https://www.bilibili.com/toy/*
 // @match        https://www.bilibilitoy.com/toy/*
 // @grant        unsafeWindow
